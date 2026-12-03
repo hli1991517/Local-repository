@@ -1,2 +1,3 @@
 My first Git project.
 I am learning how version control works.
+I am adding the third sentence.
